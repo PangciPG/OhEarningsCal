@@ -6,9 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:lIuKdMo6LftPjFoanrWXg
+UID:fBcyWr6CHbHEEroDx_3Wh
 SUMMARY:Amazon 发布财报
-DTSTAMP:20261128T133127Z
+DTSTAMP:20261128T223517Z
 DTSTART;VALUE=DATE:20261029
 DESCRIPTION:财务季度：Sep/2026。\n代码：AMZN，公司：Amazon，行业: 电子商务/云计算。\n预计每股收益: $2.01，
 	当前市值: $2\,629\,595\,300\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbo
@@ -22,9 +22,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ElbZwXwZX4oxUANKlVr1M
+UID:xvmuzH6y_ithrHqoEysSJ
 SUMMARY:Advanced Micro Devices 发布财报
-DTSTAMP:20261128T133127Z
+DTSTAMP:20261128T223517Z
 DTSTART;VALUE=DATE:20261103
 DESCRIPTION:财务季度：Sep/2026。\n代码：AMD，公司：Advanced Micro Devices，行业: 半导体。\n预计每股
 	收益: $1.68，当前市值: $789\,954\,690\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks:/
@@ -38,9 +38,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:QSOjYyT08c6GJNHR55W1Z
+UID:KqwVPHkKmWEsNrTjcOuju
 SUMMARY:Cercadia (或相关代码) 发布财报
-DTSTAMP:20261128T133127Z
+DTSTAMP:20261128T223517Z
 DTSTART;VALUE=DATE:20261104
 DESCRIPTION:财务季度：Sep/2026。\n代码：CRCL，公司：Cercadia (或相关代码)，行业: 金融/投资。\n预计每股收益:
 	 $0.42，当前市值: $19\,325\,032\,400。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?sy
@@ -54,9 +54,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:kz6vKP2WbHvQf6QRwIdAj
+UID:zQ7VQeUpAht_xnXVcU1Dp
 SUMMARY:NVIDIA 发布财报
-DTSTAMP:20261128T133127Z
+DTSTAMP:20261128T223517Z
 DTSTART;VALUE=DATE:20261117
 DESCRIPTION:财务季度：Oct/2026。\n代码：NVDA，公司：NVIDIA，行业: 半导体/人工智能。\n预计每股收益: $2.47，
 	当前市值: $3\,746\,585\,900\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbo
@@ -70,9 +70,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:hspnkfUXL_si1YRW6Nqrg
+UID:WOAJVO61_IgxFcxFc6bIw
 SUMMARY:Intuit 发布财报
-DTSTAMP:20261128T133127Z
+DTSTAMP:20261128T223517Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Oct/2026。\n代码：INTU，公司：Intuit，行业: 软件 (财务/税务)。\n预计每股收益: $2.4
 	7，当前市值: $82\,848\,506\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=
